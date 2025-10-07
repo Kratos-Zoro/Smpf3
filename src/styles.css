@@ -1,0 +1,147 @@
+:root {
+    --accent: #4f46e5;
+    --muted: #6b7280;
+    --bg: #f3f4f6;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    margin: 0;
+    background: var(--bg);
+    color: #111
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #fff;
+    border-bottom: 1px solid #eef2ff
+}
+
+.brand {
+    display: flex;
+    gap: 12px;
+    align-items: center
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    background: var(--accent);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+.nav {
+    display: flex;
+    gap: 8px
+}
+
+.btn {
+    background: var(--accent);
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 0;
+    cursor: pointer
+}
+
+.btn.ghost {
+    background: transparent;
+    border: 1px solid rgba(79, 70, 229, 0.12);
+    color: var(--accent)
+}
+
+.app {
+    max-width: 1200px;
+    margin: 16px auto
+}
+
+.container {
+    max-width: 1100px;
+    margin: 18px auto
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 18px
+}
+
+.card {
+    background: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06)
+}
+
+.list {
+    max-height: 60vh;
+    overflow: auto
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px dashed #eef2ff
+}
+
+.item h4 {
+    margin: 0
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 13px
+}
+
+.controls {
+    display: flex;
+    gap: 8px
+}
+
+.small {
+    padding: 6px 8px;
+    font-size: 13px
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px
+}
+
+.input,
+textarea,
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e6e9f2
+}
+
+textarea {
+    min-height: 80px
+}
+
+.auth-card {
+    max-width: 520px;
+    margin: 30px auto
+}
+
+.footer {
+    padding: 12px;
+    text-align: center;
+    color: var(--muted)
+}
